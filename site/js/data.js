@@ -19,7 +19,8 @@ window.GAME_DATA = {
     { title: "Spectre du Rollback",       power: "Revient à la version d'hier avant que le client ne remarque." },
     { title: "Forgeron des Certificats",  power: "Renouvelle les certificats avant leur expiration. Toujours." },
     { title: "Maître du Load Balancer",   power: "Répartit la charge si bien que personne ne la sent." },
-    { title: "Sorcier du Shell",          power: "Écrit un script bash de 200 lignes qui marche du premier coup." }
+    { title: "Sorcier du Shell",          power: "Écrit un script bash de 200 lignes qui marche du premier coup." },
+    { title: "ouais ouais oauis",          power: "ouaiiiiss." }
   ],
 
   // manies (dos de la carte)
